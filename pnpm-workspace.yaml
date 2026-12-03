@@ -10,7 +10,8 @@ dedupePeerDependents: true
 minimumReleaseAge: 1440
 
 minimumReleaseAgeExclude:
-  - pnpm@12.25.1
+  - pnpm@12.26.0
+  - node@26.14.0
 
 overrides:
   brace-expansion@<1.1.13: '>=1.1.13'
